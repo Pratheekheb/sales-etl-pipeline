@@ -1,0 +1,206 @@
+Date,Region,Product,Units,UnitPrice,Cost
+2024-04-12,West,Widget D,30.0,34,38
+2024-06-28,West,Widget C,46.0,65,53
+2024-04-02,West,Widget D,5.0,42,49
+2024-01-15,North,Widget C,12.0,47,31
+2024-04-16,West,,16.0,15,77
+2024-03-12,North,Widget A,26.0,67,30
+2024-07-07,South,Widget D,26.0,53,51
+2024-01-21,North,Widget A,48.0,54,60
+2024-04-12,South,,21.0,41,67
+2024-05-01,West,Widget D,,54,52
+2024-03-15,West,Widget B,36.0,70,65
+2024-03-28,South,Widget A,33.0,56,30
+2024-04-26,East,,30.0,30,40
+2024-04-09,South,Widget A,37.0,89,5
+2024-04-13,East,Widget B,23.0,94,12
+2024-05-31,North,Widget C,10.0,84,56
+2024-05-10,North,Widget D,5.0,45,51
+2024-05-29,North,,36.0,28,60
+2024-02-22,West,Widget A,34.0,29,18
+2024-01-02,North,Widget D,31.0,66,32
+2024-03-28,East,Widget A,10.0,27,6
+2024-06-06,,Widget A,19.0,56,30
+2024-02-07,South,Widget B,32.0,58,18
+2024-05-09,South,Widget A,1.0,23,63
+2024-07-10,,Widget C,-5.0,24,60
+2024-07-06,South,,45.0,40,11
+2024-01-21,,Widget D,4.0,10,7
+2024-06-09,North,Widget A,16.0,63,27
+2024-02-27,West,Widget D,24.0,12,22
+2024-01-22,North,Widget C,16.0,25,42
+2024-03-29,North,Widget A,2.0,96,19
+2024-02-18,East,Widget A,49.0,66,68
+2024-02-28,South,Widget D,28.0,84,32
+2024-06-18,South,Widget C,32.0,21,78
+2024-07-06,North,Widget A,27.0,83,43
+2024-01-15,West,Widget D,20.0,25,61
+2024-07-08,South,Widget C,,81,21
+2024-07-08,West,,12.0,85,48
+2024-06-23,South,Widget B,35.0,33,29
+2024-07-08,West,Widget A,33.0,37,21
+2024-02-20,East,Widget B,33.0,17,17
+2024-04-17,West,Widget C,43.0,45,29
+2024-02-24,East,Widget B,37.0,99,72
+2024-03-04,East,Widget B,,17,14
+2024-05-10,West,Widget C,3.0,67,71
+2024-02-20,East,Widget D,1.0,69,22
+2024-05-14,North,Widget B,33.0,59,38
+2024-01-21,East,Widget D,40.0,37,12
+2024-03-13,South,Widget B,10.0,50,44
+2024-06-15,West,Widget D,,73,46
+2024-01-18,North,Widget C,,36,45
+2024-05-11,West,,-5.0,72,10
+2024-03-29,South,Widget C,13.0,26,56
+2024-02-29,South,Widget B,12.0,82,30
+2024-01-14,South,Widget C,31.0,42,68
+2024-01-09,East,Widget C,46.0,93,63
+2024-03-30,East,Widget B,2.0,86,60
+2024-02-22,West,Widget B,35.0,38,63
+2024-05-09,West,Widget B,23.0,22,74
+2024-03-24,North,Widget A,17.0,55,37
+2024-04-01,North,Widget D,26.0,44,57
+2024-04-20,West,Widget A,8.0,15,26
+2024-07-06,East,Widget A,29.0,91,25
+2024-07-17,,Widget C,26.0,78,74
+2024-06-20,West,Widget B,10.0,56,74
+2024-01-08,North,Widget D,26.0,34,8
+2024-06-23,East,Widget C,,75,79
+2024-02-04,,Widget A,41.0,19,66
+2024-03-21,West,Widget B,7.0,65,66
+2024-06-12,East,Widget C,4.0,39,28
+2024-02-19,West,Widget B,45.0,14,59
+2024-04-13,East,Widget C,-5.0,42,13
+2024-05-11,,Widget B,29.0,74,7
+2024-01-02,East,Widget A,36.0,27,35
+2024-05-13,East,Widget D,25.0,58,44
+2024-02-23,East,Widget A,21.0,20,40
+2024-04-15,West,Widget D,36.0,94,28
+2024-01-04,West,Widget B,10.0,35,10
+2024-02-23,East,Widget C,37.0,72,70
+2024-07-09,West,Widget A,9.0,98,79
+2024-05-25,North,Widget D,24.0,95,8
+2024-02-13,,Widget A,,-20,10
+2024-06-10,West,Widget D,49.0,36,55
+2024-07-08,West,,35.0,58,66
+2024-01-14,East,Widget D,48.0,86,61
+2024-04-04,South,Widget D,,42,70
+2024-02-17,West,Widget B,18.0,10,79
+2024-01-15,North,Widget D,49.0,30,12
+2024-07-18,East,Widget B,39.0,64,30
+2024-07-08,West,Widget D,32.0,15,55
+2024-02-09,North,,24.0,90,49
+2024-03-22,North,Widget C,23.0,78,48
+2024-04-20,South,Widget C,32.0,14,9
+2024-02-22,,Widget D,37.0,12,74
+2024-01-24,East,Widget B,12.0,62,30
+2024-06-02,South,Widget B,49.0,32,72
+2024-07-06,South,Widget D,13.0,62,23
+2024-05-03,,Widget C,-5.0,46,24
+2024-02-10,East,Widget C,25.0,83,16
+2024-06-05,West,Widget B,35.0,83,51
+2024-01-15,West,Widget C,41.0,92,5
+2024-02-14,South,Widget A,30.0,26,18
+2024-03-05,West,Widget B,17.0,94,68
+2024-03-29,North,Widget C,49.0,87,42
+2024-03-11,West,Widget B,20.0,82,41
+2024-01-09,West,Widget A,48.0,10,15
+2024-03-28,,,25.0,60,7
+2024-05-08,South,Widget B,22.0,54,37
+2024-05-15,North,Widget B,13.0,86,10
+2024-03-03,West,Widget B,19.0,13,54
+2024-05-18,South,,49.0,71,14
+2024-03-21,,,,74,9
+2024-05-15,North,Widget B,12.0,41,27
+2024-06-11,North,,41.0,43,14
+2024-06-11,West,Widget C,19.0,81,48
+2024-02-02,East,Widget B,12.0,48,6
+2024-05-02,East,Widget C,9.0,35,17
+2024-01-05,North,Widget D,7.0,43,44
+2024-02-10,North,Widget A,28.0,63,6
+2024-01-28,East,Widget A,,12,69
+2024-05-14,East,Widget D,31.0,-20,67
+2024-03-12,West,Widget A,,21,77
+2024-01-12,West,Widget D,47.0,74,21
+2024-06-10,East,,16.0,63,13
+2024-02-02,,Widget D,5.0,14,79
+2024-02-17,West,Widget A,35.0,66,19
+2024-05-30,,Widget C,,26,28
+2024-03-02,West,Widget D,,56,42
+2024-02-06,North,Widget B,21.0,32,39
+2024-04-08,,Widget A,36.0,88,53
+2024-06-20,West,Widget D,23.0,94,73
+2024-04-13,East,Widget D,16.0,23,66
+2024-02-04,North,Widget B,39.0,75,64
+2024-07-11,West,Widget C,45.0,84,54
+2024-04-10,West,,42.0,60,79
+2024-06-23,South,Widget C,,47,13
+2024-05-10,West,Widget D,14.0,73,38
+2024-01-01,West,Widget D,31.0,47,39
+2024-01-05,South,,5.0,59,5
+2024-05-21,East,Widget A,35.0,91,44
+2024-04-12,West,Widget B,23.0,39,68
+2024-01-27,South,Widget D,29.0,88,26
+2024-05-16,,Widget B,43.0,60,64
+2024-01-15,,Widget B,11.0,72,68
+2024-03-30,North,Widget C,18.0,61,76
+2024-02-11,North,,47.0,47,15
+2024-05-03,South,Widget D,12.0,97,18
+2024-06-27,West,Widget C,9.0,88,64
+2024-03-03,South,Widget C,10.0,39,34
+2024-04-05,South,Widget D,44.0,60,39
+2024-02-21,,Widget B,17.0,90,41
+2024-04-05,South,,38.0,14,9
+2024-05-11,East,Widget B,7.0,38,30
+2024-05-30,West,Widget A,,13,66
+2024-05-22,North,Widget B,13.0,19,8
+2024-06-19,North,Widget A,,65,46
+2024-01-29,West,Widget B,42.0,26,22
+2024-02-05,North,Widget C,9.0,83,44
+2024-01-13,West,Widget C,27.0,26,76
+2024-06-08,North,Widget A,2.0,93,43
+2024-03-11,South,Widget D,5.0,97,18
+2024-07-05,North,Widget A,29.0,78,36
+2024-03-26,West,Widget A,-5.0,43,55
+2024-01-28,West,Widget B,38.0,15,42
+2024-03-06,West,Widget B,19.0,62,27
+2024-06-18,West,Widget A,8.0,75,67
+2024-02-14,West,Widget C,48.0,86,19
+2024-03-02,East,Widget B,45.0,52,29
+2024-07-03,East,Widget D,1.0,84,21
+2024-05-13,North,,22.0,32,70
+2024-01-28,West,Widget B,17.0,64,57
+2024-01-28,,Widget D,7.0,89,55
+2024-04-17,West,Widget A,25.0,84,43
+2024-02-13,West,Widget D,45.0,25,55
+2024-03-24,East,Widget A,4.0,17,74
+2024-01-30,East,Widget A,36.0,13,10
+2024-07-08,South,Widget A,6.0,13,71
+2024-03-15,East,,31.0,65,11
+2024-05-07,South,Widget A,19.0,34,55
+2024-04-01,South,Widget C,44.0,76,76
+2024-07-08,South,Widget D,39.0,76,46
+2024-05-08,South,Widget C,27.0,36,68
+2024-04-30,South,Widget A,10.0,41,19
+2024-01-27,,Widget B,26.0,59,33
+2024-07-08,,Widget A,19.0,70,37
+2024-04-30,South,Widget C,39.0,60,31
+2024-04-25,West,Widget C,3.0,28,40
+2024-01-03,East,Widget D,,30,33
+2024-04-12,East,Widget B,13.0,14,42
+2024-07-16,South,Widget D,28.0,91,61
+2024-07-18,North,Widget C,20.0,51,31
+2024-06-03,South,Widget A,,-20,59
+2024-05-16,North,Widget B,8.0,31,37
+2024-03-02,West,Widget A,41.0,30,72
+2024-06-13,East,Widget A,39.0,79,70
+2024-02-20,West,Widget B,,10,14
+2024-06-20,North,Widget D,3.0,14,9
+2024-05-31,North,Widget A,13.0,21,78
+2024-02-28,West,Widget C,28.0,99,42
+2024-04-27,North,Widget A,49.0,55,17
+2024-06-02,South,Widget B,49.0,32,72
+2024-05-31,North,Widget C,10.0,84,56
+2024-03-29,North,Widget A,2.0,96,19
+2024-01-13,West,Widget C,27.0,26,76
+2024-02-06,North,Widget B,21.0,32,39

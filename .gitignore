@@ -1,0 +1,10 @@
+# Ignore all uploaded data files
+data/*.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+.env/
